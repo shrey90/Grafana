@@ -1,0 +1,3 @@
+Grafana is a data visualisation tool works time series DB and collects metrices from the servers
+Port : 3000
+When you are connecting with an instance ,node exporter needs to be installed on it.
